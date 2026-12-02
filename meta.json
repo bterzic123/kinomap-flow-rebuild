@@ -1,0 +1,16 @@
+{
+  "scope": "flow",
+  "today": { "text": "every install answers six screens about machine, landscapes and time, then meets the same Premium screen: Transform your workout into an adventure!", "source": "audit_frames" },
+  "prices": { "monthly": "11,99 €", "yearly": "89,99 €", "trial": "none", "source": "App Store listing (France); their paywall" },
+  "asks": ["What type of machine would you want to use with Kinomap ?", "If you have a connected machine, select the brand of your equipment", "Please select your model in the list below:", "What type of landscape(s) would you like to discover with the Kinomap application?", "How much time do you have to devote to physical activity?", "In order to personalize your experience, we need to know a little more about you."],
+  "paywall": { "headline": "Transform your workout into an adventure!", "uses_answers": false },
+  "rebuild": "the machine and landscapes they pick name the Premium headline, and their sessions and duration become their first month in rides and hours",
+  "ad": { "channel": "Meta", "since": "2026-10-21", "hook": "DÉFI : QUI PEUT BATTRE STEVE CHAINEL ?", "headline": "Can you beat Steve Chainel? Premium opens every challenge." },
+  "ideas": [
+    { "n": 1, "title": "Name their machine and routes in the Premium headline", "screen": "Premium", "outcome": "CR +15–20%" },
+    { "n": 2, "title": "Swap the welcome text for their first month", "screen": "Your first month", "outcome": "CR +10–15%" },
+    { "n": 3, "title": "Let them start before the login wall", "screen": "Arrive", "outcome": "CR +5–10% · ARPU +10–17%" },
+    { "n": 4, "title": "Ask for Bluetooth and email after Premium", "screen": "Home", "outcome": "CR +10–15%" },
+    { "n": 5, "title": "Put your 4.5 stars and a subscriber next to the price", "screen": "Premium", "outcome": "CR +10–15%" }
+  ]
+}
